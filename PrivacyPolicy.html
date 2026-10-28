@@ -27,7 +27,7 @@
       <h1 data-en="Privacy Policy" data-zh="隐私政策">Privacy Policy</h1>
       <p class="lede" data-en="This policy explains how our mobile games collect, use, share, retain, and protect information on Android and iOS." data-zh="本政策说明我们的移动游戏在 Android 和 iOS 平台如何收集、使用、共享、保留和保护信息。">This policy explains how our mobile games collect, use, share, retain, and protect information on Android and iOS.</p>
       <div class="policy-meta">
-        <span><b data-en="Effective date" data-zh="生效日期">Effective date</b> <time datetime="2026-10-02" data-en="October 2, 2026" data-zh="2026年10月2日">October 2, 2026</time></span>
+        <span><b data-en="Effective date" data-zh="生效日期">Effective date</b> <time datetime="2026-10-26" data-en="October 26, 2026" data-zh="2026年10月26日">October 26, 2026</time></span>
         <span><b data-en="Platforms" data-zh="适用平台">Platforms</b> Android &amp; iOS</span>
       </div>
     </section>
@@ -78,7 +78,7 @@
             <div class="data-grid">
               <div><h3>Gameplay and app activity</h3><p>Game sessions, levels, progress, scores, achievements, game events, feature interactions, settings and preferences, session duration, and ad interactions.</p></div>
               <div><h3>Device and app information</h3><p>Device model, operating system and version, language and locale, app/package name and version, SDK version, network information, and general device settings.</p></div>
-              <div><h3>Identifiers</h3><p>Advertising identifiers such as Android Advertising ID or Apple IDFA where available and permitted, app instance identifiers, Firebase Installation ID, vendor identifiers, and similar identifiers.</p></div>
+              <div><h3>Identifiers</h3><p>Advertising identifiers such as Android Advertising ID or Apple IDFA where available and permitted, app instance identifiers, app set identifiers, Firebase Installation ID, vendor identifiers, and similar identifiers.</p></div>
               <div><h3>Advertising and attribution</h3><p>Ad impressions, clicks, video views, campaign and referral source, installs, re-engagement, conversions, and attribution results.</p></div>
               <div><h3>Diagnostics and performance</h3><p>Crash reports, stack traces, error logs, app launch and performance information, device state, and other technical diagnostic data.</p></div>
               <div><h3>Approximate location and network data</h3><p>IP address and an approximate country or region inferred from it. We do not use this information to collect precise GPS location under this policy.</p></div>
@@ -109,11 +109,12 @@
             <p>Due to serious issues we have encountered while using Firebase, we are gradually removing it from our projects. This transition is ongoing, and some Games or versions may still use Firebase and the related services described below.</p>
             <div class="provider-list">
               <div><h3>Google AdMob</h3><p>Advertising delivery and measurement, analytics, and fraud prevention. AdMob may process IP address, advertising or app identifiers, device/app information, ad interactions, product interactions, and diagnostics.</p><a href="https://policies.google.com/technologies/ads">Google advertising privacy information</a></div>
+              <div><h3>AdMob mediation partners</h3><p>Depending on the Game, ad request, region, and your privacy choices, AdMob may request ads from AppLovin, InMobi, Liftoff Monetize, Meta Audience Network, Mintegral, and Pangle. These partners may receive IP addresses, device/app and advertising identifiers, ad impressions and interactions, diagnostic information, and approximate location inferred from IP addresses to serve and measure ads and prevent fraud. The partners actually used vary by Game and version. Meta Audience Network advertising is separate from the Meta/Facebook app-event SDK described below.</p><a href="https://developers.google.com/admob/unity/privacy/gdpr">AdMob mediation privacy guidance</a></div>
               <div><h3>Google Firebase Analytics</h3><p>Gameplay and app-event analytics, audience and engagement measurement, device/app information, identifiers, purchase events, and attribution information.</p><a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a></div>
               <div><h3>Google Firebase Crashlytics</h3><p>Crash reports, stack traces, device and app state, installation identifiers, and diagnostic information used to improve stability.</p><a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a></div>
               <div><h3>Google Firebase Remote Config</h3><p>App-instance and app metadata used to deliver and evaluate configuration values and feature settings.</p><a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a></div>
               <div><h3>Tenjin</h3><p>Some Games use Tenjin for install attribution and advertising performance measurement. Tenjin may process advertising/vendor identifiers, IP address, device model, platform, locale, app/SDK/OS version, campaign, and conversion information.</p><a href="https://tenjin.com/privacy/">Tenjin Privacy Policy</a></div>
-              <div><h3>Meta/Facebook SDK</h3><p>Some Games use the Meta/Facebook SDK to collect data for app-event analytics, advertising attribution, campaign measurement, and advertising services. Depending on configuration, Meta may receive device/app information, identifiers, app events, ad interactions, and purchase events.</p><a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a></div>
+              <div><h3>Meta/Facebook SDK</h3><p>Some Games use the Meta/Facebook SDK to collect data for app-event analytics, advertising attribution, campaign measurement, and advertising services. Depending on configuration, Meta may receive device/app information, identifiers, app events, ad interactions, and purchase events. In Game versions updated to Facebook SDK 19, we disable automatic collection of screen titles and AppLink URLs as event metadata, and automatic sampling of app-screen content or element layouts for Meta product improvement. These disabled features are separate from the app events and advertising measurement described above. This describes those updated versions; an SDK upgrade does not change an older installed version.</p><a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a></div>
               <div><h3>Google Play and Apple App Store</h3><p>App distribution and in-app purchase processing. Store operators process payments and may provide us with product and transaction-status information.</p><a href="https://policies.google.com/privacy">Google Privacy Policy</a><a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a></div>
             </div>
             <p>We may also disclose information when required by law, to protect users or our rights, in connection with a corporate transaction, or to professional advisers and vendors that support our operations. We do not sell personal information in exchange for money. Disclosures for targeted or personalized advertising may nevertheless be treated as a “sale,” “sharing,” or targeted advertising under some privacy laws.</p>
@@ -126,7 +127,7 @@
               <li>You can manage advertising choices through an available in-game privacy-options form.</li>
               <li>On Android, you can reset or delete your advertising ID and manage ad-privacy settings in your device settings.</li>
               <li>On iOS, you can manage tracking permission through Apple’s App Tracking Transparency prompt and device Privacy &amp; Security settings.</li>
-              <li>Disabling personalized advertising does not necessarily remove all advertising; you may still receive contextual or non-personalized ads.</li>
+              <li>Disabling personalized advertising does not necessarily remove all advertising; you may still receive contextual or non-personalized ads. Denying tracking permission or removing an advertising ID does not by itself disable every form of analytics or diagnostic processing; those activities depend on the relevant consent requirements and SDK configuration.</li>
             </ul>
           </section>
 
@@ -175,7 +176,7 @@
             <div class="data-grid">
               <div><h3>游戏与应用活动</h3><p>游戏会话、关卡、进度、分数、成就、游戏内事件、功能交互、设置与偏好、会话时长以及广告互动。</p></div>
               <div><h3>设备与应用信息</h3><p>设备型号、操作系统及版本、语言和地区、应用或软件包名称及版本、SDK 版本、网络信息及一般设备设置。</p></div>
-              <div><h3>标识符</h3><p>在可用且获得允许的情况下，包括 Android 广告 ID、Apple IDFA 等广告标识符，以及应用实例标识符、Firebase Installation ID、供应商标识符及类似标识符。</p></div>
+              <div><h3>标识符</h3><p>在可用且获得允许的情况下，包括 Android 广告 ID、Apple IDFA 等广告标识符，以及应用实例标识符、应用集标识符、Firebase Installation ID、供应商标识符及类似标识符。</p></div>
               <div><h3>广告与归因数据</h3><p>广告展示、点击、视频观看、广告活动及推荐来源、安装、再互动、转化和归因结果。</p></div>
               <div><h3>诊断与性能信息</h3><p>崩溃报告、堆栈跟踪、错误日志、应用启动与性能信息、设备状态及其他技术诊断数据。</p></div>
               <div><h3>粗略位置与网络信息</h3><p>IP 地址以及由此推断的大致国家或地区。本政策所述用途不涉及收集精确 GPS 位置。</p></div>
@@ -206,11 +207,12 @@
             <p>由于我们在使用 Firebase 过程中遇到的严重问题，我们正在逐步从各个项目中移除 Firebase。迁移尚在进行，部分游戏或版本仍可能使用 Firebase 及下述相关服务。</p>
             <div class="provider-list">
               <div><h3>Google AdMob</h3><p>用于广告展示与衡量、分析和防止欺诈。AdMob 可能处理 IP 地址、广告或应用标识符、设备及应用信息、广告互动、产品互动及诊断信息。</p><a href="https://policies.google.com/technologies/ads">Google 广告隐私说明</a></div>
+              <div><h3>AdMob 广告中介合作伙伴</h3><p>根据具体游戏、广告请求、地区及您的隐私选择，AdMob 可能向 AppLovin、InMobi、Liftoff Monetize、Meta Audience Network、Mintegral 和 Pangle 请求广告。这些合作伙伴可能接收 IP 地址、设备/应用及广告标识符、广告展示与互动、诊断信息和由 IP 地址推断的粗略位置，用于广告展示、效果衡量及防止欺诈。实际启用的合作伙伴因游戏和版本而异。Meta Audience Network 广告服务与下述 Meta/Facebook 应用事件 SDK 属于不同接入。</p><a href="https://developers.google.com/admob/unity/privacy/gdpr">AdMob 广告中介隐私说明</a></div>
               <div><h3>Google Firebase Analytics</h3><p>用于游戏及应用事件分析、受众与互动衡量，可能处理设备和应用信息、标识符、购买事件及归因信息。</p><a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a></div>
               <div><h3>Google Firebase Crashlytics</h3><p>处理崩溃报告、堆栈跟踪、设备及应用状态、安装标识符和诊断信息，以提高游戏稳定性。</p><a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a></div>
               <div><h3>Google Firebase Remote Config</h3><p>处理应用实例及应用元数据，用于下发和评估配置参数及功能设置。</p><a href="https://firebase.google.com/support/privacy">Firebase 隐私与安全</a></div>
               <div><h3>Tenjin</h3><p>部分游戏使用 Tenjin 进行安装归因和广告效果衡量。Tenjin 可能处理广告或供应商标识符、IP 地址、设备型号、平台、语言地区、应用/SDK/系统版本、广告活动及转化信息。</p><a href="https://tenjin.com/privacy/">Tenjin 隐私政策</a></div>
-              <div><h3>Meta/Facebook SDK</h3><p>部分游戏通过 Meta/Facebook SDK 采集数据，用于应用事件分析、广告归因、广告活动衡量和广告服务。根据配置，Meta 可能接收设备及应用信息、标识符、应用事件、广告互动和购买事件。</p><a href="https://www.facebook.com/privacy/policy/">Meta 隐私政策</a></div>
+              <div><h3>Meta/Facebook SDK</h3><p>部分游戏通过 Meta/Facebook SDK 采集数据，用于应用事件分析、广告归因、广告活动衡量和广告服务。根据配置，Meta 可能接收设备及应用信息、标识符、应用事件、广告互动和购买事件。对于升级至 Facebook SDK 19 的游戏版本，我们关闭将页面标题及 AppLink URL 作为事件元数据自动采集的功能，并关闭为 Meta 产品改进而自动采样应用页面内容或元素布局的功能。关闭这些功能不等于关闭本政策所述的普通应用事件和广告效果衡量。此说明适用于完成该配置的新版本；SDK 升级不会改变用户已安装的旧版本。</p><a href="https://www.facebook.com/privacy/policy/">Meta 隐私政策</a></div>
               <div><h3>Google Play 与 Apple App Store</h3><p>用于应用分发和应用内购买处理。应用商店运营方负责处理付款，并可能向我们提供商品及交易状态信息。</p><a href="https://policies.google.com/privacy">Google 隐私政策</a><a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a></div>
             </div>
             <p>在法律要求、保护用户或我们的权利、公司交易，或向支持我们运营的专业顾问及供应商提供信息时，我们也可能披露相关信息。我们不会以收取金钱为目的出售个人信息；但在某些隐私法律下，为定向或个性化广告而进行的信息披露仍可能被视为“出售”“共享”或定向广告。</p>
@@ -223,7 +225,7 @@
               <li>您可以通过游戏内可用的隐私选项界面管理广告选择。</li>
               <li>在 Android 上，您可以通过设备设置重置或删除广告 ID，并管理广告隐私设置。</li>
               <li>在 iOS 上，您可以通过 Apple 的“App 跟踪透明度”提示以及设备的“隐私与安全性”设置管理跟踪权限。</li>
-              <li>关闭个性化广告并不一定会移除所有广告，您仍可能看到情境式或非个性化广告。</li>
+              <li>关闭个性化广告并不一定会移除所有广告，您仍可能看到情境式或非个性化广告。拒绝跟踪权限或移除广告 ID 本身并不等于关闭所有分析和诊断处理；相关处理仍取决于适用的同意要求及 SDK 配置。</li>
             </ul>
           </section>
 
