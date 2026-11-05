@@ -77,7 +77,7 @@ Keep your birds' care and growth records together, from egg to adult.
 
 记录宠物鸟的照护与成长，让养鸟日常更有条理。
 
-Download on [[Google Play]](https://play.google.com/store/apps/details?id=com.pulu.chickdiary&referrer=homepage)
+Download on [[Google Play]](https://play.google.com/store/apps/details?id=com.pulu.chickdiary&referrer=homepage) [[App Store]](https://apps.apple.com/app/id6814562829)
 
 ## Download Link
 ![img](https://puluwang.github.io/img/IglooCrush.png?v=20261001)
