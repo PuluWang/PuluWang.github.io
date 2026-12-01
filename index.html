@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Pulu Network, operated by Shanghai Pulu Network Technology Co., Ltd., is a two-person independent mobile game studio.">
   <title>Pulu Network — Independent Game Studio</title>
-  <link rel="stylesheet" href="assets/css/home.css?v=20261024">
+  <link rel="stylesheet" href="assets/css/home.css?v=20261201-2">
   <link rel="stylesheet" href="assets/css/brand.css">
 </head>
 <body>
@@ -17,6 +17,7 @@
     <nav aria-label="Main navigation">
       <a href="#games" data-en="Games" data-zh="游戏">Games</a>
       <a href="#apps" data-en="Apps" data-zh="应用">Apps</a>
+      <a href="#dramas" data-en="Short Dramas" data-zh="短剧">Short Dramas</a>
       <a href="#about" data-en="About" data-zh="关于我们">About</a>
       <a href="PrivacyPolicy.html" data-en="Privacy" data-zh="隐私条例">Privacy</a>
       <a href="GoogleAdsAPI.html" data-en="API Use" data-zh="API 使用说明">API Use</a>
@@ -51,6 +52,7 @@
       <div><strong>2</strong><span data-en="team members" data-zh="团队成员">team members</span></div>
       <div><strong>37</strong><span data-en="published games" data-zh="已发布游戏">published games</span></div>
       <div><strong>1</strong><span data-en="published app" data-zh="已发布应用">published app</span></div>
+      <div><strong>2</strong><span data-en="short dramas" data-zh="短剧作品">short dramas</span></div>
       <div><strong>2</strong><span data-en="mobile platforms" data-zh="移动平台">mobile platforms</span></div>
     </section>
 
@@ -110,6 +112,39 @@
           </figure>
         </div>
       </article>
+    </section>
+
+    <section class="section dramas-section" id="dramas" aria-labelledby="dramas-heading">
+      <div class="section-heading">
+        <div>
+          <p class="section-kicker" data-en="Our productions" data-zh="影视作品">Our productions</p>
+          <h2 id="dramas-heading" data-en="Short Dramas" data-zh="短剧">Short Dramas</h2>
+        </div>
+        <div class="drama-controls" id="dramaControls" hidden>
+          <button id="dramaPrevious" type="button" aria-controls="dramaTrack" aria-disabled="true">
+            <span aria-hidden="true">←</span>
+            <span class="drama-control-label" data-en="Previous drama" data-zh="上一部短剧">Previous drama</span>
+          </button>
+          <button id="dramaNext" type="button" aria-controls="dramaTrack">
+            <span aria-hidden="true">→</span>
+            <span class="drama-control-label" data-en="Next drama" data-zh="下一部短剧">Next drama</span>
+          </button>
+        </div>
+      </div>
+      <div class="drama-track" id="dramaTrack" tabindex="0">
+        <article class="game-card drama-card">
+          <div class="game-art">
+            <img src="img/drama-divorce-certificates.webp" alt="" loading="lazy" width="836" height="471">
+          </div>
+          <h3 data-en="Three Divorce Certificates, One Pickup Schedule" data-zh="三张离婚证，一张接送表">Three Divorce Certificates, One Pickup Schedule</h3>
+        </article>
+        <article class="game-card drama-card">
+          <div class="game-art">
+            <img src="img/drama-emperors-secret.webp" alt="" loading="lazy" width="836" height="471">
+          </div>
+          <h3 data-en="Your Majesty, Your Little Secret Is Out!" data-zh="皇上，您的小心思露馅啦">Your Majesty, Your Little Secret Is Out!</h3>
+        </article>
+      </div>
     </section>
 
     <section class="section split" id="about">
@@ -175,6 +210,6 @@
     <span data-en="Independent game studio" data-zh="独立游戏工作室">Independent game studio</span>
   </footer>
   <script src="assets/js/games-data.js?v=a1ce9bd5bf65"></script>
-  <script src="assets/js/home.js"></script>
+  <script src="assets/js/home.js?v=20261201"></script>
 </body>
 </html>

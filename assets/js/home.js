@@ -145,3 +145,28 @@ languageSwitch.addEventListener("click", () => {
 });
 
 applyLanguage(currentLanguage);
+
+const dramaTrack = document.querySelector("#dramaTrack");
+const dramaPrevious = document.querySelector("#dramaPrevious");
+const dramaNext = document.querySelector("#dramaNext");
+
+function updateDramaControls() {
+  const end = dramaTrack.scrollWidth - dramaTrack.clientWidth;
+  dramaPrevious.setAttribute("aria-disabled", dramaTrack.scrollLeft <= 1);
+  dramaNext.setAttribute("aria-disabled", dramaTrack.scrollLeft >= end - 1);
+}
+
+dramaPrevious.addEventListener("click", () => {
+  if (dramaPrevious.getAttribute("aria-disabled") === "false") {
+    dramaTrack.scrollTo({ left: 0 });
+  }
+});
+dramaNext.addEventListener("click", () => {
+  if (dramaNext.getAttribute("aria-disabled") === "false") {
+    dramaTrack.scrollTo({ left: dramaTrack.scrollWidth });
+  }
+});
+dramaTrack.addEventListener("scroll", updateDramaControls, { passive: true });
+window.addEventListener("resize", updateDramaControls);
+updateDramaControls();
+document.querySelector("#dramaControls").hidden = false;
