@@ -156,16 +156,19 @@ function updateDramaControls() {
   dramaNext.setAttribute("aria-disabled", dramaTrack.scrollLeft >= end - 1);
 }
 
-dramaPrevious.addEventListener("click", () => {
-  if (dramaPrevious.getAttribute("aria-disabled") === "false") {
-    dramaTrack.scrollTo({ left: 0 });
+function scrollDrama(direction) {
+  const start = dramaTrack.firstElementChild.offsetLeft;
+  const end = dramaTrack.scrollWidth - dramaTrack.clientWidth;
+  const positions = Array.from(dramaTrack.children, card => Math.min(card.offsetLeft - start, end));
+  if (direction < 0) positions.reverse();
+  const left = positions.find(position => (position - dramaTrack.scrollLeft) * direction > 1);
+  if (left !== undefined) {
+    dramaTrack.scrollTo({ left });
   }
-});
-dramaNext.addEventListener("click", () => {
-  if (dramaNext.getAttribute("aria-disabled") === "false") {
-    dramaTrack.scrollTo({ left: dramaTrack.scrollWidth });
-  }
-});
+}
+
+dramaPrevious.addEventListener("click", () => scrollDrama(-1));
+dramaNext.addEventListener("click", () => scrollDrama(1));
 dramaTrack.addEventListener("scroll", updateDramaControls, { passive: true });
 window.addEventListener("resize", updateDramaControls);
 updateDramaControls();
