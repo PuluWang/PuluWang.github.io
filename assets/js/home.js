@@ -150,6 +150,20 @@ const dramaTrack = document.querySelector("#dramaTrack");
 const dramaPrevious = document.querySelector("#dramaPrevious");
 const dramaNext = document.querySelector("#dramaNext");
 
+// Keep the pinned dramas in order and shuffle every other drama on each page load.
+function arrangeDramas() {
+  const cards = Array.from(dramaTrack.children);
+  const pinned = cards
+    .filter(card => card.dataset.pin)
+    .sort((a, b) => Number(a.dataset.pin) - Number(b.dataset.pin));
+  const others = cards.filter(card => !card.dataset.pin);
+  for (let i = others.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [others[i], others[j]] = [others[j], others[i]];
+  }
+  dramaTrack.append(...pinned, ...others);
+}
+
 function updateDramaControls() {
   const end = dramaTrack.scrollWidth - dramaTrack.clientWidth;
   dramaPrevious.setAttribute("aria-disabled", dramaTrack.scrollLeft <= 1);
@@ -171,5 +185,6 @@ dramaPrevious.addEventListener("click", () => scrollDrama(-1));
 dramaNext.addEventListener("click", () => scrollDrama(1));
 dramaTrack.addEventListener("scroll", updateDramaControls, { passive: true });
 window.addEventListener("resize", updateDramaControls);
+arrangeDramas();
 updateDramaControls();
 document.querySelector("#dramaControls").hidden = false;
